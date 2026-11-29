@@ -1,0 +1,1 @@
+# AZ-104-Bicep-NSG-Rule-Test.
