@@ -1,4 +1,4 @@
-# Azure Bicep NSG Rule Test
+# Azure NSG Troubleshooting & Network Watcher Diagnostics
 
 I deployed a virtual network and subnet-level network security group (NSG) in East US with Azure Bicep. Azure Network Watcher first reported **Deny** for inbound TCP port 80. After I deployed an exception for one internal source IP and one destination IP, the same diagnostic reported **Allow**.
 
